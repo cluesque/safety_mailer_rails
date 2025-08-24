@@ -1,0 +1,15 @@
+#!/usr/bin/env ruby
+
+require_relative '../config/environment'
+
+if ARGV.length != 2
+  puts "Usage: #{$0} <name> <email>"
+  exit 1
+end
+
+name = ARGV[0]
+email = ARGV[1]
+
+UserMailer.with(user: User.new(name: name, email: email)).time_mail.deliver
+
+puts "Time email sent to #{name} at #{email}"
