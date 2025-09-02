@@ -253,7 +253,7 @@ GEM
       rubocop-performance (>= 1.24)
       rubocop-rails (>= 2.30)
     ruby-progressbar (1.13.0)
-    safety_mailer (0.0.10)
+    safety_mailer (0.1.0)
     securerandom (0.4.1)
     sshkit (1.24.0)
       base64
